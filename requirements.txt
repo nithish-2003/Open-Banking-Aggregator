@@ -1,0 +1,3 @@
+# WealthTrack Launcher Requirements
+# Currently no external Python packages needed
+# This file is kept for future extensions
